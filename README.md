@@ -4,6 +4,8 @@
 
 This repository documents the October 2026 Kaggle Playground S6E10 competition work. It contains a general-purpose starter pipeline (`pipeline.py`) and experiment results. **Leaderboard scores and ranks below are dated public snapshots, not private/final validation results.**
 
+[Kaggle competitions case study](https://senanur-cetin.vercel.app/projects/kaggle-competitions-2026) by [Senanur Çetin](https://senanur-cetin.vercel.app/)
+
 
 **License:** code is [MIT](LICENSE). The Kaggle competition data is not included and stays under the competition's own terms. These are historical experiment logs, not a maintained production classifier.
 
